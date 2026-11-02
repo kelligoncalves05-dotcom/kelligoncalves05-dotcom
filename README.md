@@ -1,5 +1,5 @@
 
-### Olá, eu sou a Kelli Gonçalves! 👋💜
+### Olá, eu sou a Kelli Tatiane ! 👋💜
 
 🚀 Desenvolvedora Android Jr em formação | Kotlin
 📚 Estudando: Kotlin, Android Studio, Git e GitHub
