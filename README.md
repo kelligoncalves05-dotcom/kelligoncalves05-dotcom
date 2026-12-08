@@ -6,4 +6,4 @@ Olá, eu sou a Kelli Tatiane! 👋
 Estudando: Kotlin, Android Studio, Python, Git e GitHub
 Buscando oportunidade 100% remota como Analista de CRM ou Dev Jr
 
-🔗 LinkedIn: www.linkedin.com/in/kelli-tatiane
+🔗 LinkedIn: https://www.linkedin.com/in/kelli-tatiane-dev
