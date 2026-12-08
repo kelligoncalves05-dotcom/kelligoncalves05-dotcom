@@ -1,15 +1,9 @@
+Olá, eu sou a Kelli Tatiane! 👋
 
-### Olá, eu sou a Kelli Tatiane ! 👋💜
+🚀 Analista de CRM | RD Station, HubSpot e Salesforce | Gestão Comercial & ADS
+📱 Desenvolvedora Android Jr em formação | Kotlin
 
-🚀 Desenvolvedora Android Jr em formação | Kotlin
-📚 Estudando: Kotlin, Android Studio, Git e GitHub
-🎯 Em busca da primeira oportunidade como Dev Jr
+Estudando: Kotlin, Android Studio, Python, Git e GitHub
+Buscando oportunidade 100% remota como Analista de CRM ou Dev Jr
 
-✨ Sobre mim:
-- 🌱 Atualmente aprendendo Android com Kotlin
-- 💜 Apaixonada por tecnologia e código limpo
-- 👩‍💻 Criando meus primeiros projetos no GitHub
-📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelli-tatiane-8a8694320)
-
+🔗 LinkedIn: www.linkedin.com/in/kelli-tatiane
